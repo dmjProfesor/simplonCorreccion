@@ -1,0 +1,20 @@
+f2c44dd HEAD@{0}: pull origin main: Fast-forward
+a8e91a0 HEAD@{1}: checkout: moving from develop to main
+01ce92b HEAD@{2}: pull origin develop: Fast-forward
+48ec485 HEAD@{3}: checkout: moving from hotfix/readme to develop
+f9ee767 HEAD@{4}: commit: [DMJ] readme creado
+a8e91a0 HEAD@{5}: checkout: moving from main to hotfix/readme
+a8e91a0 HEAD@{6}: checkout: moving from feature/Registro to main
+0f2c8b4 HEAD@{7}: commit (merge): [DMJ]Resolucion del conflicto
+aabffd8 HEAD@{8}: checkout: moving from develop to feature/Registro
+48ec485 HEAD@{9}: pull origin develop: Fast-forward
+580f17b HEAD@{10}: checkout: moving from feature/Registro to develop
+aabffd8 HEAD@{11}: commit: [DMJ] modificacion de registro
+580f17b HEAD@{12}: checkout: moving from develop to feature/Registro
+580f17b HEAD@{13}: checkout: moving from feature/metrica to develop
+741f576 HEAD@{14}: commit: [DMJ] modificacion de metrica
+580f17b HEAD@{15}: checkout: moving from develop to feature/metrica
+580f17b HEAD@{16}: Branch: renamed refs/heads/temp_desarrollo_01 to refs/heads/develop
+580f17b HEAD@{18}: checkout: moving from main to temp_desarrollo_01
+a8e91a0 HEAD@{19}: Branch: renamed refs/heads/inicio_produccion_old to refs/heads/main
+a8e91a0 HEAD@{21}: clone: from https://github.com/dmjProfesor/pruebaGit26.git
